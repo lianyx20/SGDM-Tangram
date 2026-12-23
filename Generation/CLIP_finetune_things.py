@@ -1,0 +1,10 @@
+"""Fine-tune CLIP with THINGS targets."""
+
+if __package__:
+    from .clip_training import main
+else:
+    from clip_training import main
+
+
+if __name__ == "__main__":
+    main("things")
